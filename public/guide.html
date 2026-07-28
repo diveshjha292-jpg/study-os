@@ -1,0 +1,301 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Rakhi Study OS — Complete Guide</title>
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link href="https://fonts.googleapis.com/css2?family=Sora:wght@600;700&family=Inter:wght@400;500;600;700&display=swap" rel="stylesheet">
+<style>
+:root{--bg:#fdf3f7;--card:#fff;--ink:#3c2333;--sub:#93677d;--line:#f4d9e5;--ac:#c2407c;--acs:#fbe6f0;--acd:#a12d64;
+--teal:#3b9d84;--teals:#e2f4ee;--amber:#c07a2a;--ambers:#fdf0dd;--red:#c0394f;--reds:#fce9ec;--sh:0 1px 2px rgba(140,45,90,.06),0 8px 24px rgba(140,45,90,.09)}
+*{margin:0;padding:0;box-sizing:border-box}
+body{font-family:Inter,system-ui,sans-serif;background:var(--bg);color:var(--ink);line-height:1.62;font-size:15.5px}
+.wrap{max-width:780px;margin:0 auto;padding:24px 18px 60px}
+h1,h2,h3{font-family:Sora,sans-serif;letter-spacing:-.02em}
+.cover{text-align:center;padding:36px 20px;border-radius:24px;margin-bottom:24px;color:#fff;
+ background:linear-gradient(150deg,var(--ac),#8e3a86 55%,#5b3b9e);box-shadow:0 16px 44px rgba(120,40,90,.3)}
+.cover .sp{letter-spacing:8px;opacity:.85;font-size:18px}
+.cover h1{font-size:32px;margin:10px 0 6px}
+.cover p{opacity:.92;font-size:14.5px}
+.cover .tag{font-size:11.5px;letter-spacing:.16em;text-transform:uppercase;opacity:.75;margin-top:12px}
+h2{font-size:21px;margin:32px 0 12px;display:flex;align-items:center;gap:10px}
+h2 .n{background:var(--ac);color:#fff;min-width:31px;height:31px;border-radius:10px;display:grid;place-items:center;font-size:15px;flex-shrink:0}
+h3{font-size:16.5px;margin:20px 0 7px;color:var(--acd)}
+.card{background:var(--card);border:1.5px solid var(--line);border-radius:16px;padding:19px;box-shadow:var(--sh);margin-bottom:14px}
+p{margin-bottom:10px}
+ul,ol{margin:0 0 11px 21px}
+li{margin-bottom:6px}
+.tip{background:var(--teals);border-left:4px solid var(--teal);border-radius:0 12px 12px 0;padding:12px 15px;margin:13px 0;font-size:14.5px}
+.warn{background:var(--ambers);border-left:4px solid var(--amber);border-radius:0 12px 12px 0;padding:12px 15px;margin:13px 0;font-size:14.5px}
+.stop{background:var(--reds);border-left:4px solid var(--red);border-radius:0 12px 12px 0;padding:12px 15px;margin:13px 0;font-size:14.5px}
+.tip b:first-child,.warn b:first-child,.stop b:first-child{display:block;margin-bottom:3px}
+table{width:100%;border-collapse:collapse;margin:12px 0;font-size:14px}
+th,td{text-align:left;padding:9px 11px;border-bottom:1.5px solid var(--line);vertical-align:top}
+th{background:var(--acs);color:var(--acd);font-weight:700;font-size:12px;letter-spacing:.05em;text-transform:uppercase}
+td:first-child{font-weight:600}
+.nowrap td:first-child{white-space:nowrap}
+.chip{display:inline-block;background:var(--acs);color:var(--acd);padding:2px 10px;border-radius:99px;font-size:12.5px;font-weight:600}
+.big{font-family:Sora;font-size:17.5px;color:var(--acd);font-weight:600;margin-bottom:8px}
+.rule{background:linear-gradient(130deg,var(--acs),var(--card));border:1.5px solid var(--line);border-radius:16px;padding:20px;text-align:center;margin:22px 0}
+.rule .q{font-family:Sora;font-size:19px;font-weight:700;color:var(--acd);line-height:1.35}
+.rule .m{font-size:13.5px;color:var(--sub);margin-top:8px}
+.steps{counter-reset:s;list-style:none;margin-left:0}
+.steps li{counter-increment:s;padding-left:34px;position:relative;margin-bottom:11px}
+.steps li::before{content:counter(s);position:absolute;left:0;top:2px;width:23px;height:23px;background:var(--acs);color:var(--acd);
+ border-radius:8px;display:grid;place-items:center;font-size:12.5px;font-weight:700;font-family:Sora}
+.ex{background:var(--bg);border:1.5px dashed var(--line);border-radius:12px;padding:13px 15px;margin:11px 0;font-size:14px}
+.ex .lab{font-size:11px;font-weight:700;letter-spacing:.09em;text-transform:uppercase;color:var(--sub);margin-bottom:5px}
+.bad{color:var(--red)}
+.good{color:var(--teal)}
+footer{text-align:center;color:var(--sub);font-size:12.5px;margin-top:38px;padding-top:18px;border-top:1.5px solid var(--line)}
+@media print{body{background:#fff}.cover{box-shadow:none}.card{box-shadow:none}}
+.box{background:var(--acs);border-left:4px solid var(--ac);border-radius:0 12px 12px 0;padding:13px 16px;margin:14px 0;font-size:14.5px}
+.good{color:var(--teal);background:var(--teals);border-radius:12px;padding:13px 16px;margin:12px 0;display:block}
+.bad{color:var(--red);background:var(--reds);border-radius:12px;padding:13px 16px;margin:12px 0;display:block}
+.sign{margin-top:34px;padding-top:18px;border-top:1.5px solid var(--line);text-align:center;color:var(--sub);font-size:14px}
+.sign b{color:var(--ac)}
+.tiny{font-size:12px;color:var(--sub);margin-top:-4px}
+h3{margin:20px 0 6px;font-size:17px;color:var(--acd)}
+ol,ul{margin:8px 0 8px 22px}
+li{margin-bottom:5px}
+th{background:var(--acs);text-align:left}
+th,td{border:1px solid var(--line);padding:8px 11px}
+@media print{.cover{box-shadow:none}h2{page-break-after:avoid}h3{page-break-after:avoid}table,.box,.good,.bad{page-break-inside:avoid}}
+</style>
+</head>
+<body>
+<div class="wrap">
+
+ <div class="cover">
+  <div class="sp">✦ ✦ ✦</div>
+  <h1>Rakhi Study OS</h1>
+  <p>Complete guide — har feature, step by step</p>
+  <div class="tag">Plan · Learn · Practice · Excel</div>
+ </div>
+
+ <h2>1. Sabse pehle — ye app hai kis liye</h2>
+ <p>Tum padhai me acchi ho. Problem sirf ek hai: <b>tum answer me zaroorat se zyada likh deti ho.</b> Teacher ko chahiye seedha bookish NCERT-style point, aur tum poori story likh deti ho. Marks wahin katte hain.</p>
+ <p>Ye app usi ek problem ke liye bana hai. Baaki sab — tests, flashcards, map, planner — usi ke around hai.</p>
+ <div class="box"><b>Ek line me:</b> kam likho, sahi shabd me likho, point-wise likho.</div>
+
+ <h2>2. Word limit — ye yaad kar lo</h2>
+ <table>
+  <tr><th>Marks</th><th>Kitne shabd</th><th>Kitne points</th></tr>
+  <tr><td>2</td><td>~30</td><td>2–3</td></tr>
+  <tr><td>3</td><td>~50</td><td>3–4</td></tr>
+  <tr><td>4</td><td>~70</td><td>4</td></tr>
+  <tr><td>5</td><td>~90</td><td>4–5</td></tr>
+  <tr><td>6</td><td>~120</td><td>5</td></tr>
+  <tr><td>8</td><td>~150</td><td>5–6</td></tr>
+ </table>
+ <p>App har jagah ye limit khud dikhata hai — tumhe yaad rakhne ki zaroorat nahi, bas red hone se pehle rukna hai.</p>
+
+ <h2>3. App ke 8 tabs</h2>
+
+ <h3>🏠 Home</h3>
+ <p>Do countdown — half-yearly aur final. Streak (lagataar kitne din padha). Har subject ka progress bar. Aur weak chapters ki list.</p>
+ <p>Exam ki date <b>Home pe hi set karni hai</b> — dono boxes me tap karke.</p>
+
+ <h3>📖 Books (Subjects)</h3>
+ <p>Har chapter ka card. Andar milega: summary, keywords, important questions, exam questions, aur revision note.</p>
+ <p>Har chapter pe 4 buttons hain:</p>
+ <ul>
+  <li><b>Revising</b> — abhi padh rahi ho</li>
+  <li><b>Mastered</b> — ho gaya, progress bar badh jayega</li>
+  <li><b>Mark weak</b> — Home pe weak list me aa jayega</li>
+  <li><b>✕ Not in my syllabus</b> — chapter poori tarah chhup jayega (tests, flashcards, planner, progress — kahin nahi aayega)</li>
+ </ul>
+ <div class="box"><b>Zaroori:</b> Jo chapters ab CBSE syllabus me nahi hain, un pe pehle se <b>"Not in CBSE syllabus"</b> ka tag hai aur wo band hain. Agar tumhare school me koi aisa chapter padhaya jaa raha hai, uspe <b>"↩ Put back in syllabus"</b> daba do.</div>
+
+ <h3>📝 My notes — har chapter me</h3>
+ <p>Har chapter card me neeche <b>"My notes"</b> ka box hai. Class me teacher ne jo bola, apne points, doubts — sab wahan likh do.</p>
+ <ul>
+  <li>Apne aap save hota hai — koi save button nahi</li>
+  <li>Neeche word count dikhta hai</li>
+  <li>Har chapter ka alag rehta hai</li>
+ </ul>
+
+ <h3>✍️ Train (Trainer) — sabse important tab</h3>
+ <p>Yahi wo tab hai jo tumhari asli problem theek karega. Question list me ab <b>900+ questions</b> hain, subject ke hisaab se grouped. Aur sabse upar ek option hai — <b>"✍️ Apna question khud likho"</b>: jo question teacher ne diya ho ya jo tumhe practice karna ho, wo type karo, uska chapter chuno, aur usi pe Trainer ke saare tools chal jayenge (AI rewrite aur AI check bhi usi question pe).</p>
+<p>Steps:</p>
+ <ol>
+  <li>Subject aur chapter chuno</li>
+  <li>Question chuno</li>
+  <li>Marks chuno (2 / 3 / 5 / 8)</li>
+  <li>Answer likho</li>
+ </ol>
+ <p>Likhte waqt neeche ka meter <b>green → amber → red</b> hota jayega. Red matlab limit cross — kaato.</p>
+ <p>Buttons:</p>
+ <ul>
+  <li><b>Make it shorter</b> — filler words hata deta hai</li>
+  <li><b>Bookish tips</b> — textbook wali phrasing dikhata hai</li>
+  <li><b>✦ AI rewrite</b> — tumhara answer NCERT style me point-wise likh ke deta hai</li>
+  <li><b>✦ AI check</b> — examiner ki tarah marks aur galtiyan batata hai</li>
+ </ul>
+
+ <h3>🎯 Tests</h3>
+ <p>Char mode: chapter test, half-yearly, final, aur CBSE sectioned paper (Section A–E, asli pattern).</p>
+ <p>Pehle <b>chapters tick karo</b> — questions sirf unhi se aayenge. Jitne zyada chapters, utne zyada questions aur utna zyada time.</p>
+
+ <p><b>Written question aaye to do tarike hain:</b></p>
+ <ul>
+  <li><b>App me likho</b> — textarea me type karo, word counter chalta rahega</li>
+  <li><b>Copy me likh ke photo do</b> — 📷 se answer sheet ki photo lo, phir "Scan photo → text" dabao. App tumhari handwriting padh lega.</li>
+ </ul>
+
+ <p><b>Answer dekhne ke liye:</b> "Done — show model points" dabao. Poora model answer milega:</p>
+ <ul>
+  <li>Opening line kya honi chahiye</li>
+  <li>Kitne points, aur har point kis keyword pe</li>
+  <li>Textbook kya kehti hai</li>
+  <li>Closing line</li>
+  <li>Saare keywords</li>
+ </ul>
+ <p>Phir <b>✦ AI grade</b> se examiner wali checking le sakti ho. Uske baad khud ko honestly mark karo — Full ✓ / Half / Missed ✗.</p>
+
+ <h3>📄 Answer sheet — test ke baad</h3>
+ <p>Test khatam hote hi milega:</p>
+ <ul>
+  <li>Marks aur percentage</li>
+  <li><b>Grade</b> — A1, A2, B1, B2, C1, C2, D</li>
+  <li>Kitne full ✓, kitne half ◑, kitne missed ✗</li>
+  <li><b>📄 Answer sheet dekho</b> — har question, tumhara answer, model answer, aur us question ke marks. Written questions me ye bhi ki word limit cross hui ya nahi.</li>
+ </ul>
+
+ <h3>🔄 Revise</h3>
+ <p>Char deck: flashcards (har chapter me 16 cards — core idea, summary, saare MCQ facts, keywords, term cards aur exam questions), terms, timeline, aur India ka map (9 layers — location, physiography, rivers, climate, soils, vegetation, hazards, states, neighbours). Map pe "Hide labels" dabao to quiz mode ban jata hai.</p>
+ <p>Upar subject aur chapter ka filter hai — sirf jo padh rahi ho wahi nikalo.</p>
+
+ <h3>📅 Plan (Planner)</h3>
+ <p>Din ke hisaab se chapter-wise tasks. Tick karo, streak badhta hai.</p>
+
+ <h3>⚠️ Errors (Mistakes)</h3>
+ <p>Char tarah ki galtiyan apne aap log hoti hain:</p>
+ <ul>
+  <li><b>Over-explaining</b> — limit cross ki</li>
+  <li><b>Wrong term</b> — keyword ya MCQ galat</li>
+  <li><b>Weak structure</b> — half marks mile</li>
+  <li><b>Time</b> — time management</li>
+ </ul>
+ <p>Exam se ek din pehle sirf ye tab padh lena — sabse zyada faayda yahin se hoga.</p>
+
+ <h3>✦ Dev — tumhara apna assistant</h3>
+ <div class="box"><b>Dev khulta kaise hai:</b> neeche wali patti me aakhri tab <b>Dev</b> hai. Aur screen pe hamesha ek <b>gulaabi ✦ Dev button</b> tairta rehta hai (neeche daayin taraf) — kisi bhi tab se usse daba do, Dev khul jayega.</div>
+ <p>Aakhri tab. Dev ko <b>kuch bhi</b> pooch sakti ho:</p>
+ <ul>
+  <li>"Nomadic Empires ka summary do"</li>
+  <li>"Ye answer kaise likhun?"</li>
+  <li>"Half-yearly ke liye kya revise karun?"</li>
+  <li>"App me photo upload kaise karun?"</li>
+  <li>"Mujhe ek MCQ quiz do"</li>
+ </ul>
+ <p>Dev ko tumhara <b>poora syllabus</b> pata hai — 61 chapters, book ke hisaab se. Agar tum koi aisa chapter poochhogi jo syllabus me nahi hai, wo seedha bata dega. App ka har feature bhi usse pata hai.</p>
+ <p>Hinglish me jawaab deta hai. Chat save rehti hai. Neeche suggestion chips hain — soch me mat pado, koi bhi daba do.</p>
+
+ <h2>4. Backup — hafte me ek baar</h2>
+ <p>Sab kuch tumhare phone me save hota hai. <b>Agar browser ka data clear kiya, sab chala jayega.</b> Mahino ki mehnat.</p>
+ <p>Isliye Settings (upar ⚙️) me jaake:</p>
+ <ul>
+  <li><b>⭳ Save backup</b> — ek file download hogi (notes, progress, mistakes, Dev chat, sab)</li>
+  <li><b>⭱ Restore backup</b> — wo file wapas daalo, sab aa jayega</li>
+ </ul>
+ <div class="box">Hafte me ek baar, Sunday ko. Bas ek tap. Kar lena.</div>
+
+
+ <h2>5. AI features — kya hai aur kitna chalega</h2>
+
+ <p>App me paanch cheezein AI se chalti hain. Baaki sab bina internet ke bhi chalta hai.</p>
+ <table>
+  <tr><th>Feature</th><th>Kahan</th><th>Ek baar me</th></tr>
+  <tr><td>✦ AI rewrite</td><td>Train</td><td>1 request</td></tr>
+  <tr><td>✦ AI check (examiner)</td><td>Train</td><td>1 request</td></tr>
+  <tr><td>✦ AI grade</td><td>Tests</td><td>1 request</td></tr>
+  <tr><td>Dev ka har jawaab</td><td>Dev</td><td>1 request</td></tr>
+  <tr><td>Photo scan ka summary</td><td>Tests / Notes</td><td>1 request</td></tr>
+ </table>
+
+ <h3>Limit kitni hai</h3>
+ <p>App teen alag AI services use karta hai. Pehli na chale to doosri, doosri na chale to teesri — apne aap.</p>
+ <table>
+  <tr><th>Service</th><th>Ek minute me</th><th>Ek din me</th></tr>
+  <tr><td>Gemini (pehla)</td><td>~10–15</td><td>kuch sau se ~1,500</td></tr>
+  <tr><td>Groq (doosra)</td><td>~30</td><td>~1,000</td></tr>
+  <tr><td>Hugging Face (teesra)</td><td>kam</td><td>kam</td></tr>
+ </table>
+ <p class="tiny">Ye companies apni limits badalti rehti hain, isliye number thoda upar-neeche ho sakta hai.</p>
+
+ <div class="box"><b>Seedhi baat:</b> bhaari padhai wale din tum shayad <b>30–50 requests</b> karogi. Sabse kam limit bhi lo, to bhi wo tumhari zaroorat se <b>20 guna zyada</b> hai. Limit chhuegi hi nahi. Tension mat lo.</div>
+
+ <h3>Agar limit lag hi jaye</h3>
+ <p>Dev bolega <i>"Thoda ruk ke poochna"</i> ya <i>"Abhi jawab nahi de pa raha"</i>. Tab:</p>
+ <ul>
+  <li><b>Ek minute ruk jao</b> — minute wali limit apne aap reset ho jati hai</li>
+  <li>Phir bhi na chale to <b>agle din</b> chalu ho jayega</li>
+  <li>Baar-baar send mat dabao — usse limit aur jaldi bhar jati hai</li>
+ </ul>
+
+ <h3>AI ke bina kya-kya chalega</h3>
+ <p>Ghabrana mat — app ka <b>90% hissa AI ke bina bhi chalta hai</b>, offline bhi:</p>
+ <ul>
+  <li>Saare 61 chapters, notes, keywords, questions</li>
+  <li>Poore 1,314 questions ke tests</li>
+  <li><b>Model answers</b> — ye AI se nahi aate, pehle se app me hain</li>
+  <li>Flashcards, terms, timeline, map</li>
+  <li>My notes, planner, mistakes, progress, backup</li>
+ </ul>
+ <p>AI sirf <b>extra help</b> hai — tumhara answer sudharna aur doubt poochna. Padhai uske bina bhi poori ho jayegi.</p>
+
+ <div class="box"><b>Ek aur baat:</b> AI ko internet chahiye. Offline ho to AI wale buttons kaam nahi karenge, baaki sab chalega.</div>
+
+ <h2>6. Ek accha answer kaisa dikhta hai</h2>
+ <p class="bad"><b>❌ Aise mat likho (5 marks):</b><br>
+ "Federalism ek bahut hi important concept hai jo humare desh me bahut samay se chala aa raha hai aur iska matlab hota hai ki jab do level ki government hoti hai to dono ke paas apne apne kaam hote hain aur ye bahut zaroori hai kyunki India bahut bada desh hai aur yahan bahut saari bhashayein hain…"</p>
+ <p class="good"><b>✓ Aise likho (5 marks, ~90 words):</b><br>
+ Federalism is a system in which power is divided between a central authority and constituent units.<br>
+ 1. <b>Two levels of government</b> — Union and States, each with its own jurisdiction.<br>
+ 2. <b>Division of powers</b> — Union List, State List and Concurrent List.<br>
+ 3. <b>Written Constitution</b> — the division is constitutionally guaranteed.<br>
+ 4. <b>Independent judiciary</b> — settles Centre–State disputes.<br>
+ 5. <b>Unitary tilt</b> — residuary powers rest with the Union.<br>
+ Thus, Indian federalism balances national unity with regional autonomy.</p>
+
+ <h2>7. Roz ka routine — 40 minute</h2>
+ <ol>
+  <li><b>5 min</b> — Home kholo, countdown dekho, aaj ka target set karo</li>
+  <li><b>15 min</b> — Subjects me ek chapter padho, My notes me apne points likho</li>
+  <li><b>10 min</b> — Trainer me us chapter ka ek answer likho</li>
+  <li><b>5 min</b> — usi chapter ka chhota test do</li>
+  <li><b>5 min</b> — Mistakes tab dekho</li>
+ </ol>
+ <p>Kuch samajh na aaye to Dev se pooch lo. Wo hamesha wahin hai.</p>
+
+ <h2>8. App update kaise hota hai</h2>
+ <p>Kuch download karne ki zaroorat nahi. Jab bhi Divesh naya version daalta hai:</p>
+ <ol>
+  <li>Tum app kholti ho (ya usse wapas screen pe laati ho)</li>
+  <li>App khud check karta hai ki naya version aaya ya nahi</li>
+  <li>App turant khul jata hai (purane version pe), aur naya version peeche-peeche download hota hai. Aate hi screen ek baar apne aap refresh hoti hai — bas</li>
+ </ol>
+ <p>Wo ek chhota sa refresh normal hai, ghabrana mat. Tumhara data — notes, progress, mistakes, Dev chat — sab waisa ka waisa rehta hai.</p>
+ <div class="box"><b>Internet chahiye update ke liye.</b> Offline ho to app purane version pe chalta rahega, poori tarah — aur agli baar internet aate hi khud update ho jayega.</div>
+
+ <h2>9. Kuch kaam na kare to</h2>
+ <table>
+  <tr><th>Problem</th><th>Kya karo</th></tr>
+  <tr><td>AI jawab nahi de raha</td><td>Internet check karo, phir ek minute ruk ke dobara. Section 5 padho.</td></tr>
+  <tr><td>Send button dab nahi raha</td><td>Pichla jawaab aa raha hai. Aane do, phir chalega.</td></tr>
+  <tr><td>Photo scan nahi ho rahi</td><td>Seedhi photo, acchi roshni me. Internet chahiye.</td></tr>
+  <tr><td>Map nahi khul raha</td><td>"Show real map" ke liye internet chahiye. Offline map hamesha chalega.</td></tr>
+  <tr><td>App purana lag raha hai</td><td>App band karke dobara kholo. Naya version hoga to apne aap aa jayega — screen ek baar refresh hogi, wo normal hai.</td></tr>
+  <tr><td>Data gayab</td><td>Settings → Restore backup.</td></tr>
+ </table>
+
+ <div class="sign">
+  <p>Sab kuch tumhare liye banaya hai. Jo bhi toote, bata dena.</p>
+  <p><b>— your dev, Divesh</b></p>
+ </div>
+
+</div>
+</body>
+</html>
